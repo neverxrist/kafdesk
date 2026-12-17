@@ -215,6 +215,7 @@ jobs:
             ### Highlights
             - **Trace** an id across a saved topic set (key and message body, including Avro)
             - Consume **from end** opens on the newest messages; Refresh reads past the end from when you opened the topic
+            - Shared control height scale across toolbars, icon buttons, and partition chips
             - Group snapshot: lag by topic, trend and stalled groups, sidebar lag badges
             - Live Tail flushes in batches and shows how many messages it skipped
             - Messages over 256 KB show a preview with “Load full”
