@@ -2693,7 +2693,8 @@ button.lag-stat-btn:disabled {
 
 .filter-toolbar {
   display: flex;
-  align-items: center;
+  /* Label sits above the input — pin the square to the input row, not the whole field. */
+  align-items: flex-end;
   gap: 0.4rem;
   margin-bottom: 0.35rem;
 }
@@ -2702,7 +2703,17 @@ button.lag-stat-btn:disabled {
   flex: 1;
   min-width: 0;
   margin: 0;
-  gap: 0;
+  gap: 0.28rem;
+}
+
+.filter-toolbar .field > label {
+  display: block;
+  height: 0.85rem;
+  font-size: 0.78rem;
+  line-height: 0.85rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .filter-toolbar input {
@@ -2718,11 +2729,12 @@ button.lag-stat-btn:disabled {
 
 .filter-toolbar .refresh-icon-btn {
   flex: 0 0 auto;
-  align-self: center;
+  align-self: flex-end;
   width: var(--ctrl-sq);
   min-width: var(--ctrl-sq);
   height: var(--ctrl-sq);
   margin: 0;
+  padding: 0 !important;
 }
 
 .groups-lag-filter {
